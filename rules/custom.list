@@ -4,6 +4,7 @@
 # Grok / xAI；不包含整个 X / Twitter
 host-suffix, grok.com, AI
 host-suffix, x.ai, AI
+host-suffix, grokusercontent.com, AI
 
 # AI 搜索、编程与模型平台
 host-suffix, perplexity.ai, AI
@@ -16,6 +17,8 @@ host-suffix, cursorapi.com, AI
 host-suffix, cursor-cdn.com, AI
 host-suffix, cursorvm.com, AI
 host, accounts.spacex.ai, AI
+host, accounts.spacexsi.com, AI
+host, auth.grokipedia.com, AI
 
 # 模型与服务平台
 host-suffix, mistral.ai, AI
@@ -37,11 +40,14 @@ host-suffix, midjourney.com, AI
 # Dify：云平台与发布的 WebApp
 host-suffix, dify.ai, AI
 host-suffix, udify.app, AI
-# Manus：主站与 API（api.manus.ai）
+# Manus：主站、API（api.manus.ai）与静态资源
 host-suffix, manus.im, AI
 host-suffix, manus.ai, AI
+host, files.manuscdn.com, AI
 host-suffix, you.com, AI
+# ElevenLabs：主站、API 与生成文件
 host-suffix, elevenlabs.io, AI
+host-suffix, elevenlabsusercontent.com, AI
 
 # Google AI Studio / NotebookLM；其余 Gemini 域名由上游 Gemini.list 处理
 host, aistudio.google.com, AI
