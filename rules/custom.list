@@ -71,3 +71,4 @@ host-suffix, claudeusercontent.com, AI
 host-suffix, deepseek.com, direct
 host-suffix, kimi.ai, direct
 host-suffix, kimi.com, direct
+host, api.moonshot.ai, direct
