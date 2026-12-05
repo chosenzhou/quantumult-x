@@ -49,7 +49,14 @@ host-suffix, you.com, AI
 host-suffix, elevenlabs.io, AI
 host-suffix, elevenlabsusercontent.com, AI
 
-# Google AI Studio / NotebookLM；其余 Gemini 域名由上游 Gemini.list 处理
+# Gemini 网页别名、静态资源和 API；主站由上游 Gemini.list 处理
+host, gemini.app.google, AI
+host, gemini.gstatic.com, AI
+host, geminiweb-pa.clients.google.com, AI
+host, geminiweb-pa.clients6.google.com, AI
+host, generativelanguage.googleapis.com, AI
+
+# Google AI Studio / NotebookLM
 host, aistudio.google.com, AI
 host-suffix, notebook.google.com, AI
 host-suffix, notebooklm.google.com, AI
